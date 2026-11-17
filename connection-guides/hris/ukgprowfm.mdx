@@ -35,13 +35,13 @@ UKG Pro Workforce Management uses an OAuth LDAP (password-based) flow. You'll ne
     Grant the integration user:
 
     - A manager Function Access Profile that allows managing employee time-off requests (create and edit).
-    - A Manager Role with an employee group (Hyperfind) covering every employee you want to manage time-off for. Employees outside this scope are rejected.
+    - A Manager Role with an employee group (Hyperfind) covering every employee you want to manage time-off for. Requests for employees outside this scope are rejected.
     - Data access to those same employees.
 
     If time-off requests should be approved automatically instead of left pending, enable Auto Approval on the relevant time-off request subtype.
 
     <Note>
-      The exact profile, role, and access-point names vary by UKG tenant and version. Ask your UKG admin to grant the integration user manager-level time-off permissions covering the employees in scope.
+      The exact profile, role, and access point names vary by UKG tenant and version. Ask your UKG admin to grant the integration user manager-level time-off permissions covering the employees in scope.
     </Note>
   </Step>
 </Steps>
